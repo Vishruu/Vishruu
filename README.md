@@ -1,6 +1,7 @@
 ## Hi there 👋
 
-**Vishruu** is a ✨ _special_ ✨
+**Vishruu** is a ✨ _We_ ✨
+<!--
 🔭 I’m currently working on Home
 🌱 I’m currently learning Programming
 👯 I’m looking to collaborate on Coding, data analysis, or web development.
@@ -8,6 +9,7 @@
 💬 Ask me about Coding 
 📫 Reach me in Marathi, Hindi, English
 ⚡ fun fact is am beginner 😁
+-->
 
 
 <!--
